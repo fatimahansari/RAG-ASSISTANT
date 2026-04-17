@@ -1,0 +1,10 @@
+Contextual ChatBot
+Retrieval-Augmented Generation (RAG) has revamped chatbots, 
+making them more brilliant at understanding conversations 
+and delivering fitting responses. This unique project brings 
+together CTransformers, Lama.cpp, LangChain, Chroma, 
+and Streamlit to create a chatbot experience akin to ChatGPT.
+This system delivers answers based on the information found 
+in these files using Markdown files. It breaks down Markdown pages,
+turns them into smaller parts, and stores these bits as numbers in Chroma, 
+forming a handy database for finding context.

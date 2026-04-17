@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RAG assistant</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>RAG ASSISTANT</h1>
+      </header>
+
+      <main id="main">
+        <section id="page-menu" class="page" aria-label="Choose action">
+          <p class="subtitle">What do you want to do?</p>
+          <div class="menu-grid">
+            <button type="button" class="menu-card" id="goUpload" aria-label="Add documents">
+              <span class="menu-card-title">Add documents</span>
+              <span class="menu-card-desc">Upload <code>.txt</code> or <code>.pdf</code> files</span>
+            </button>
+            <button type="button" class="menu-card" id="goAsk" aria-label="Ask a question">
+              <span class="menu-card-title">Ask a question</span>
+              <span class="menu-card-desc">Query</span>
+            </button>
+          </div>
+        </section>
+
+        <section id="page-upload" class="page" aria-label="Upload documents" hidden>
+          <button type="button" class="btn ghost back-btn" id="backFromUpload">← Back</button>
+          <div class="card">
+            <h2>Add documents</h2>
+            <input
+              type="file"
+              id="fileInput"
+              accept=".txt,.pdf,text/plain,application/pdf"
+              multiple
+            />
+            <button type="button" id="uploadBtn" class="btn primary">Ingest</button>
+            <p id="uploadStatus" class="status" role="status"></p>
+          </div>
+        </section>
+
+        <section id="page-ask" class="page" aria-label="Ask a question" hidden>
+          <button type="button" class="btn ghost back-btn" id="backFromAsk">← Back</button>
+          <div class="card">
+            <h2>Ask a question</h2>
+            <label class="label" for="question">Question</label>
+            <textarea id="question" rows="3" placeholder="Your question"></textarea>
+            <button type="button" id="askBtn" class="btn primary">Ask</button>
+            <p id="askStatus" class="status" role="status"></p>
+            <h3 id="answerHeading" class="answer-heading" hidden>Answer</h3>
+            <pre id="answer" class="answer" hidden></pre>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

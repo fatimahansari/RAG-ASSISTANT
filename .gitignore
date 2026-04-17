@@ -1,0 +1,7 @@
+.env
+frontend/.env*
+chroma_db/
+uploads/
+frontend/node_modules/
+__pycache__/
+.venv/
